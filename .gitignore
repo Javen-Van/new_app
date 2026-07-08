@@ -1,0 +1,10 @@
+node_modules/
+.pnpm-store/
+dist/
+dist-electron/
+.DS_Store
+.idea/
+.env
+.env.local
+npm-debug.log*
+pnpm-debug.log*
